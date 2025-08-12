@@ -1,0 +1,7 @@
+A wireless sensor network (WSN) is a system designed to remotely monitor and control a specific phenomenon or event. The Internet of Things (IoT) describes the network of physical objects “things” that are embedded with sensors, software, and other technologies for the purpose of connecting and exchanging data with other devices and systems over the internet.
+
+IoT and WSN are closely related, with WSN playing a crucial role in gathering data for IoT applications. WSNs can be used to collect data from physical objects and the environment, which can then be processed and used by IoT devices.  Route seletion refers to the process of determining the optimal paths for data transmission from source nodes to the sink or destination node. Wireless Sensor Networks (WSNs) integrated with the Internet of Things (IoT) need efficient route selection mechanisms to optimize communication and resource utilization.
+
+A large number of energy aware and shortest path based route selection approaches have been proposed to enhance the routing efficiency in WSNs. The Seagull Optimization Algorithm (SOA) is a recently proposed meta-heuristic optimization algorithm inspired by seagull foraging behavior. It introduces an innovative approach for route selection in IoT-assisted WSNs, utilizing an enhanced version of the Seagull Optimization Algorithm.
+
+The proposed route selection approach will be simulated in NS3 and expected to outperform the existing optimization techniques.
